@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi there, I'm Kirill 👋
 
-<!--
-**p1mcky/p1mcky** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python Backend Developer
 
-Here are some ideas to get you started:
+I build backend services using Python, FastAPI, PostgreSQL, Kafka and Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently exploring distributed systems, high-load architectures and system design.
+
+---
+
+## 🚀 Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,redis,kafka,docker,kubernetes,git,linux,bash,vscode" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- High Load Systems
+- System Design
+- Algorithms & Data Structures
+- Kubernetes
+- Distributed Systems
+
+---
